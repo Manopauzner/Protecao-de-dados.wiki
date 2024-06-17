@@ -70,7 +70,7 @@ I.	Assegurar que suas equipes possuam acesso e conhecimento desta política, bem
 II.	Ser referência da área em relação à segurança da informação, servindo como exemplo de conduta para as pessoas sob a sua gestão;
 III.	Cumprir e fazer cumprir esta política e demais itens aqui referenciados;
 IV.	Determinar quais áreas e cargos devem ter acesso à informação sob sua responsabilidade;
-V.	Seguir as regras definidas nas políticas de SEG-SKY-007-Política de Controle de Acesso;
+V.	Seguir as regras definidas nas políticas de SEG-SKY-007-;
 VI.	Antes e/ou durante a contratação de um parceiro, será necessário por parte da SKYLAN:
 a)	Submeter o Acordo de Confidencialidade (NDA) a todos fornecedores ou parceiros que receberão alguma informação da SKYLAN considerada sensível ao negócio;
 b)	Submeter esta Política a parceiros contratados que acessarão informações sigilosas, exigindo assinatura e o repasse do conteúdo a seus empregados responsáveis pela prestação de serviços dentro da SKYLAN;
