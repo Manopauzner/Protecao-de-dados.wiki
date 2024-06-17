@@ -32,3 +32,48 @@ b) Digital, por meio da rede interna;
 c)Plataforma EAD SkyLearning.
 
 A política deve estar disponível em local de acesso para todos e protegida contra alterações. Estes, devem aderir a PSI (Política de Segurança da Informação), comprometendo-se a agir de acordo com as informações dela.
+
+# 5. RESPONSABILIDADES
+Todas as normas aqui estabelecidas serão seguidas por todos os USUÁRIOS e a equipe de segurança encontra-se a total disposição para sanar dúvidas e auxílio técnico.
+
+## 5.1 DA SKYLAN
+Cabe à SKYLAN através do seu departamento Administrativo:
+I.	Atribuir no momento de contratação dos profissionais, a formalização e o aceite da política, bem como colher as assinaturas e realizar o arquivamento;
+II.	Apresentar a política e colher a assinatura do Termo de Responsabilidade e Ciência da Política de Segurança da Informação dos profissionais já contratados, bem como efetuar o arquivamento dela;
+III.	Comunicar à equipe de segurança da informação formalmente e prontamente toda e qualquer alteração no quadro funcional, contratações, demissões, alterações de cargos, funções, entre outros necessários, em prazo mínimo, a fim de evitar acessos não autorizados e/ou desnecessários; e
+IV.	Aplicar sanções cabíveis mediante a um incidente de Segurança da Informação (Penalidades) conforme regulamento interno.
+
+Cabe à SKYLAN através do seu departamento de Segurança da Informação:
+I.	Gerir o uso de tecnologias necessárias ao bom andamento dos negócios, incluindo ações preventivas e tratamento de incidentes com o propósito de promover maior nível de segurança da informação;
+II.	Submeter as versões da PSI (Política de Segurança da Informação), e após a aprovação, publicar e promover a divulgação dela na SKYLAN;
+III.	Propor as metodologias e processos específicos para a segurança da informação;
+IV.	Propor e apoiar iniciativas que visem à segurança dos ativos de informação;
+V.	Promover conscientização de todos os USUÁRIOS em relação à importância da segurança da informação, por meio de campanhas, palestras, treinamentos e outros meios; e
+VI.	Apoiar a avaliação e a adequação de controles específicos de Segurança da Informação para novos sistemas ou serviços.
+
+## 5.2 DOS USUÁRIOS EM GERAL
+Os USUÁRIOS da SKYLAN em qualquer nível hierárquico, serão responsáveis em cumprir e zelar pela realização eficaz das políticas e princípios da segurança da informação, no compromisso com os critérios legais e éticos que envolvem a SKYLAN.
+É de total responsabilidade de cada USUÁRIO qualquer prejuízo ou dano que vierem a sofrer ou causarem à SKYLAN e/ou a terceiros, em decorrência do não atendimento às diretrizes dessa Política e das demais políticas aqui referidas.
+Cabe a todos USUÁRIOS da SKYLAN:
+I.	Cumprir fielmente as diretrizes estabelecidas nesta política;
+II.	Buscar orientação do superior, em caso de dúvidas;
+III.	Assinar o Termo de Responsabilidade e aceite da PSI (Política de Segurança da Informação);
+IV.	Preservar as informações contra o acesso, modificação, divulgação ou destruição não autorizada pela SKYLAN;
+V.	Utilizar senha segura, devendo alterar a mesma, conforme periodicidade determinada pela SKYLAN;
+VI.	Garantir que os recursos de TI sejam utilizados somente para fins profissionais e de interesse da SKYLAN; e
+VII.	Comunicar imediatamente a equipe de segurança da informação, qualquer descumprimento ou violação desta política.
+
+## 5.3 DOS GESTORES
+É responsabilidade de cada gestor registrar, atribuir valor, analisar quanto aos riscos e classificar as informações da sua área, além de ser responsável pela manutenção, revisão e cancelamento de autorização à determinada informação ou conjunto de informações sob sua guarda.
+Cabe a todo gestor:
+I.	Assegurar que suas equipes possuam acesso e conhecimento desta política, bem como as instruções aqui estabelecidas; 
+II.	Ser referência da área em relação à segurança da informação, servindo como exemplo de conduta para as pessoas sob a sua gestão;
+III.	Cumprir e fazer cumprir esta política e demais itens aqui referenciados;
+IV.	Determinar quais áreas e cargos devem ter acesso à informação sob sua responsabilidade;
+V.	Seguir as regras definidas nas políticas de SEG-SKY-007-Política de Controle de Acesso;
+VI.	Antes e/ou durante a contratação de um parceiro, será necessário por parte da SKYLAN:
+a)	Submeter o Acordo de Confidencialidade (NDA) a todos fornecedores ou parceiros que receberão alguma informação da SKYLAN considerada sensível ao negócio;
+b)	Submeter esta Política a parceiros contratados que acessarão informações sigilosas, exigindo assinatura e o repasse do conteúdo a seus empregados responsáveis pela prestação de serviços dentro da SKYLAN;
+c)	Submeter o código de ética a terceiros que prestarão serviços em nome da SKYLAN;
+VII.	Assegurar que os acessos dos parceiros de negócio da SKYLAN estejam em conformidade com as diretrizes dessa política e demais itens referenciados; e
+VIII.	Apoiar a equipe de segurança da informação em eventuais violações.
