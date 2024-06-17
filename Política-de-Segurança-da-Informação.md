@@ -72,7 +72,7 @@ Cabe a todo gestor:
 * Ser referência da área em relação à segurança da informação, servindo como exemplo de conduta para as pessoas sob a sua gestão;
 * Cumprir e fazer cumprir esta política e demais itens aqui referenciados;
 * Determinar quais áreas e cargos devem ter acesso à informação sob sua responsabilidade;
-* Seguir as regras definidas nas políticas de SEG-SKY-007-;
+* Seguir as regras definidas nas políticas de SEG-SKY-007-[Controle de acesso](https://github.com/Manopauzner/Protecao-de-dados/wiki/Controle-de-Acesso);
 * Antes e/ou durante a contratação de um parceiro, será necessário por parte da SKYLAN:
 > Submeter o Acordo de Confidencialidade (NDA) a todos fornecedores ou parceiros que receberão alguma informação da SKYLAN considerada sensível ao negócio;
  
