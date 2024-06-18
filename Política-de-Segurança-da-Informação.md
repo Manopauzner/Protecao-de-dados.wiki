@@ -4,6 +4,8 @@ A SKYLAN e/ou SKYSHIELD entende que a tecnologia da informação (TI) deve ser u
 Nesse documento apresentaremos um conjunto de instruções e procedimentos para normatizar e melhorar nossa visão e um gerenciamento sistemático dos riscos de segurança aplicado na proteção da integridade, confidencialidade e disponibilidade da informação, pilares básicos conforme definido nas normas NBR ISO/IEC 27001 e 27002, específicas para melhores práticas relacionadas à segurança da informação juntamente com a norma NBR ISO/IEC 31000 específica para gestão de riscos.
 A Política de Segurança da Informação, também referida como PSI, é o documento que orienta e estabelece as diretrizes corporativas da SKYLAN e/ou SKYSHIELD para a proteção dos ativos de informação e a prevenção de responsabilidade legal para todos os usuários. Deve, portanto, ser cumprida e aplicada em todas as áreas da empresa.
 
+
+
 # 2.JUSTIFICATIVA
 As informações podem existir de muitas maneiras, sendo: escrita em papel, armazenada e transmitida por meios eletrônicos, exibida em áudio e vídeo ou falada em conversas formais ou informais. Seja qual for a forma ou o meio através do qual a informação seja apresentada ou compartilhada ela deverá estar sempre protegida adequadamente, de acordo com os controles definidos nesta política.
 A segurança da informação torna possível essa proteção das informações contra as mais diversas formas de ameaças e riscos existentes hoje, principalmente aqueles de caráter cibernético e possibilitará a preservação da imagem, competitividade, atendimento a requisitos legais e lucratividade dos negócios da SKYLAN e/ou SKYSHIELD. 
