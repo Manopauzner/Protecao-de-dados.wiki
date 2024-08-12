@@ -11,7 +11,7 @@ Conduzimos empresas e pessoas à fortificar seu negócio com segurança na infor
 
 # Índice Principal
 ## Políticas e Normas
-[Política de Segurança da Informação](https://github.com/Manopauzner/Protecao-de-dados/wiki/Pol%C3%ADtica-de-Seguran%C3%A7a-da-Informa%C3%A7%C3%A3o # "toolpi")
+[Política de Segurança da Informação](https://github.com/Manopauzner/Protecao-de-dados/wiki/Pol%C3%ADtica-de-Seguran%C3%A7a-da-Informa%C3%A7%C3%A3o  "Conjunto de controles, que podem ser políticas, procedimentos, responsabilidades e um gerenciamento sistemático dos riscos de segurança aplicado na proteção da informação e de suma importância dentre as preocupações de qualquer empresa")
 
 [Política de Acesso e Controle de Identidade](https://github.com/Manopauzner/Protecao-de-dados/wiki/Controle-de-Acesso)
 
@@ -25,10 +25,10 @@ Conduzimos empresas e pessoas à fortificar seu negócio com segurança na infor
 [FAQs sobre Compliance e Segurança]
 
 # Suporte e Contato
-[Equipe de Segurança da Informação](https://github.com/Manopauzner/Protecao-de-dados/wiki/Home/_edit#)
-[Equipe de Compliance](https://github.com/Manopauzner/Protecao-de-dados/wiki/Home/_edit#)
-[Reportar um Incidente de Segurança](https://github.com/Manopauzner/Protecao-de-dados/wiki/Home/_edit#)
-[Envie suas Sugestões](https://github.com/Manopauzner/Protecao-de-dados/wiki/Home/_edit#)
+[Equipe de Segurança da Informação]
+[Equipe de Compliance]
+[Reportar um Incidente de Segurança]
+[Envie suas Sugestões]
 
 # Últimas Atualizações
 
