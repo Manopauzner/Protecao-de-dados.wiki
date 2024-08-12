@@ -1,0 +1,3 @@
+**Fragilidade e Incidente de Segurança da Informação:** Um evento isolado, ou uma série de eventos indesejados ou inesperados e que podem comprometer as operações de negócio da SKYLAN E/OU SKYSHIELD, ameaçando qualquer ativo de TI ou a segurança da informação conforme PSI da SKYLAN E/OU SKYSHIELD
+
+**Resposta a Incidente:** Conjunto de ações coordenadas com a finalidade de paralisar e conter os efeitos adversos produzidos por um evento classificado como incidente de segurança da informação
