@@ -5,9 +5,11 @@ Em consonância com a PSI (Política de Segurança da Informação) da SKYLAN E/
 
 [**ANPD**](# "Autoridade Nacional de Proteção de Dados")
 
-[Fragilidade e Incidente de Segurança da Informação](https://github.com/Manopauzner/Protecao-de-dados/wiki/_new?wiki%5Bname%5D=_Footer "Um evento isolado, ou uma série de eventos indesejados ou inesperados e que podem comprometer as operações de negócio da SKYLAN E/OU SKYSHIELD, ameaçando qualquer ativo de TI ou a segurança da informação conforme PSI da SKYLAN E/OU SKYSHIELD"
+[Política de Segurança da Informação](https://github.com/Manopauzner/Protecao-de-dados/wiki/Pol%C3%ADtica-de-Seguran%C3%A7a-da-Informa%C3%A7%C3%A3o)
 
-[Resposta a Incidente](https://github.com/Manopauzner/Protecao-de-dados/wiki/_new?wiki%5Bname%5D=_Footer "Conjunto de ações coordenadas com a finalidade de paralisar e conter os efeitos adversos produzidos por um evento classificado como incidente de segurança da informação."
+[Fragilidade e Incidente de Segurança da Informação](https://github.com/Manopauzner/Protecao-de-dados/wiki/_new?wiki%5Bname%5D=_Footer "Um evento isolado, ou uma série de eventos indesejados ou inesperados e que podem comprometer as operações de negócio da SKYLAN E/OU SKYSHIELD, ameaçando qualquer ativo de TI ou a segurança da informação conforme PSI da SKYLAN E/OU SKYSHIELD")
+
+[Resposta a Incidente](https://github.com/Manopauzner/Protecao-de-dados/wiki/_new?wiki%5Bname%5D=_Footer "Conjunto de ações coordenadas com a finalidade de paralisar e conter os efeitos adversos produzidos por um evento classificado como incidente de segurança da informação.")
 
 # PUBLICO-ALVO
 
