@@ -16,28 +16,15 @@ Este procedimento deve ser divulgado para:
 As regras aqui definidas deverão ser seguidas quando ocorrer a necessidade de comunicação.
 
 # PAPEIS E RESPONSABILIDADES
-
-Comitê de SI
-Comitê responsável pela coordenação das ações e deliberações relacionadas a área de segurança da informação	
-Analisar e deliberar sobre ações a serem realizadas para a comunicação do incidente. 
-Quaisquer necessidades não constantes neste procedimento, a SKYLAN E/OU SKYSHIELD, o Comitê de SI, deverão seguir as recomendações descritas em: RESOLUÇÃO CD/ANPD Nº 15, DE 24 DE ABRIL DE 2024 - RESOLUÇÃO CD/ANPD Nº 15, DE 24 DE ABRIL DE 2024 - DOU - Imprensa Nacional (in.gov.br)
-Cabe ao comitê de SI da SKYLAN E/OU SKYSHIELD acompanhar, revisar e fiscalizar periodicamente este procedimento e avaliar a adequação, suficiência e eficácia dos procedimentos aqui definidos
-
-DPO		Executar os procedimentos necessários a fim de atender às obrigações legais e às exigências da ANPD, inclusive prazos:
-O incidente deve ser comunicado aos titulares pelo controlador contados a partir do conhecimento do incidente em até 3 dias úteis.
-
-O incidente deve ser comunicado à ANPD pelo controlador contados a partir do conhecimento do incidente:
-•	Em até 3 dias úteis
-•	Em até 6 dias úteis se o agente de tratamento for de pequeno porte (Conforme Resolução CD/ANPD nº 2, de 27 de janeiro de 2022) Obrigatório apresentar Declaração de agente de pequeno porte
-Todos os procedimentos a serem tomados na ocorrência de incidentes de segurança, recomenda-se o acesso à página https://www.gov.br/anpd/pt-br/assuntos/incidente-de-seguranca .
-
-Equipe de Respostas a Incidente 	
-Equipe responsável pelas atividades relacionadas ao tratamento e resposta a incidentes de segurança da informação. 
-
-	Assessorar o Comitê de Segurança da Informação e as outras áreas na análise e tomada de decisões a respeito de como efetuara as comunicações.
-Realizar a análise do incidente de segurança da informação, de forma a propor medidas para eliminar ou solucionar problemas que causaram o incidente.
-Realizar a comunicação com pessoas ou organizações conforme procedimento.
-
+---------------------------------------------------------------------------------------------------------
+|  Papeis               |   Responsabilidades                                                            |
+|-----------------------|--------------------------------------------------------------------------------|
+|  Comitê de SI         | Comitê responsável pela coordenação das ações e deliberações relacionadas a área de segurança da informação. Analisar e deliberar sobre ações a serem realizadas para a comunicação do incidente. Quaisquer necessidades não constantes neste procedimento, a SKYLAN E/OU SKYSHIELD, o Comitê de SI, deverão seguir as recomendações descritas em: RESOLUÇÃO CD/ANPD Nº 15, DE 24 DE ABRIL DE 2024 - RESOLUÇÃO CD/ANPD Nº 15, DE 24 DE ABRIL DE 2024 DOU - Imprensa Nacional (in.gov.br). Cabe ao comitê de SI da SKYLAN E/OU SKYSHIELD acompanhar, revisar e fiscalizar periodicamente este procedimento e avaliar a adequação, suficiência e eficácia dos procedimentos aqui definidos |
+| DPO		        | Executar os procedimentos necessários a fim de atender às obrigações legais e às exigências da ANPD, inclusive prazos. O incidente deve ser comunicado aos titulares pelo controlador contados a partir do conhecimento do incidente em até 3 dias úteis. O incidente deve ser comunicado à ANPD pelo controlador contados a partir do conhecimento do incidente: Em até 3 dias úteis. Em até 6 dias úteis se o agente de tratamento for de pequeno porte (Conforme Resolução CD/ANPD nº 2, de 27 de janeiro de 2022) Obrigatório apresentar Declaração de agente de pequeno porte
+Todos os procedimentos a serem tomados na ocorrência de incidentes de segurança, recomenda-se o acesso à página https://www.gov.br/anpd/pt-br/assuntos/incidente-de-seguranca . |
+| Equipe de Respostas a Incidente| Equipe responsável pelas atividades relacionadas ao tratamento e resposta a incidentes de segurança da informação. 
+ Assessorar o Comitê de Segurança da Informação e as outras áreas na análise e tomada de decisões a respeito de como efetuara as comunicações. Realizar a análise do incidente de segurança da informação, de forma a propor medidas para eliminar ou solucionar problemas que causaram o incidente. Realizar a comunicação com pessoas ou organizações conforme procedimento. |
+---------------------------------------------------------------------------------------------------------
 INDICADORES 
 Descrição	Método de apuração	Frequência
 Percentual comunicados	Número de incidentes comunicados no período, dividido pelo número total de incidentes de SI registrados no período, multiplicado por 100.
