@@ -12,15 +12,12 @@ Conduzimos empresas e pessoas à fortificar seu negócio com segurança na infor
 # Índice Principal
 ## Políticas e Normas
 [Política de Segurança da Informação](https://github.com/Manopauzner/Protecao-de-dados/wiki/Pol%C3%ADtica-de-Seguran%C3%A7a-da-Informa%C3%A7%C3%A3o)
-[Política de Compliance](https://github.com/Manopauzner/Protecao-de-dados/wiki/Home/_edit#)
 [Política de Privacidade e Proteção de Dados](https://github.com/Manopauzner/Protecao-de-dados/wiki/Home/_edit#)
-[Política de Acesso e Controle de Identidade](https://github.com/Manopauzner/Protecao-de-dados/wiki/Home/_edit#)
-[Política de Gestão de Riscos](https://github.com/Manopauzner/Protecao-de-dados/wiki/Home/_edit#)
+[Política de Acesso e Controle de Identidade](https://github.com/Manopauzner/Protecao-de-dados/wiki/Controle-de-Acesso)
+
 ## Procedimentos Operacionais
 [Gestão de Incidentes de Segurança](https://github.com/Manopauzner/Protecao-de-dados/wiki/Home/_edit#)
-[Plano de Continuidade de Negócios](https://github.com/Manopauzner/Protecao-de-dados/wiki/Home/_edit#)
 [Backup e Recuperação de Desastres](https://github.com/Manopauzner/Protecao-de-dados/wiki/Home/_edit#)
-[Auditoria Interna e Monitoramento Contínuo](https://github.com/Manopauzner/Protecao-de-dados/wiki/Home/_edit#)
 ## Ferramentas e Recursos
 [Plataformas de Monitoramento e Detecção de Ameaças](https://github.com/Manopauzner/Protecao-de-dados/wiki/Home/_edit#)
 [Recursos de Treinamento e Certificação](https://github.com/Manopauzner/Protecao-de-dados/wiki/Home/_edit#)
