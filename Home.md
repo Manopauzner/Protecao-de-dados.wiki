@@ -12,7 +12,7 @@ Conduzimos empresas e pessoas à fortificar seu negócio com segurança na infor
 # Índice Principal
 ## Políticas e Normas
 [Política de Segurança da Informação](https://github.com/Manopauzner/Protecao-de-dados/wiki/Pol%C3%ADtica-de-Seguran%C3%A7a-da-Informa%C3%A7%C3%A3o)
-[Política de Privacidade e Proteção de Dados](https://github.com/Manopauzner/Protecao-de-dados/wiki/Home/_edit#)
+[Política de Privacidade e Proteção de Dados](https://github.com/Manopauzner/Protecao-de-dados/wiki/Home/_edit# "Este é um tooltip")
 [Política de Acesso e Controle de Identidade](https://github.com/Manopauzner/Protecao-de-dados/wiki/Controle-de-Acesso)
 
 ## Procedimentos Operacionais
