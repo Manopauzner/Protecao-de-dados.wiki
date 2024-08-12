@@ -2,6 +2,7 @@
 Em consonância com a PSI (Política de Segurança da Informação) da SKYLAN E/OU SKYSHIELD, as normas ABNT NBR ISO/IEC 27001, 27002 e 27701 e ABNT NBR ISO/IEC 29151 e a Lei Geral de Proteção de Dados (LGPD), este documento tem por objetivo estabelecer diretrizes para assegurar que o controlador comunique à ANPD e ao titular de dados a ocorrência de incidentes de segurança que possa acarretar risco ou dano relevante aos titulares da forma e prazo estabelecidos em Lei.
 
 # DEFINIÇÕES
+?ANPD
 **ANPD:**	Autoridade Nacional de Proteção de Dados
 
 **Fragilidade e Incidente de Segurança da Informação:** Um evento isolado, ou uma série de eventos indesejados ou inesperados e que podem comprometer as operações de negócio da SKYLAN E/OU SKYSHIELD, ameaçando qualquer ativo de TI ou a segurança da informação conforme PSI da SKYLAN E/OU SKYSHIELD
