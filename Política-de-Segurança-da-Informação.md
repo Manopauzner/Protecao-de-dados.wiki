@@ -18,7 +18,6 @@ Esta política tem como objetivos:
 * Resguardar a SKYLAN e/ou SKYSHIELD quanto à confidencialidade, integridade e disponibilidade das informações que estão sob sua gestão de responsabilidade;
 * Assegurar a segurança das redes e dos sistemas de informação, independentemente da sua localização; 
 * Gerir e monitorar as medidas de Segurança da Inform
-* ***
 * ação;
 * Gerir de forma segura os ativos de hardware, software, redes e comunicações da SKYLAN e/ou SKYSHIELD;
 * Direcionar a implementação de controles e processos internos;
