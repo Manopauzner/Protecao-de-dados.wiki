@@ -38,7 +38,7 @@ As regras aqui definidas deverão ser seguidas quando ocorrer a necessidade de c
 
 # PROCESSO 
 
-[Procedimento](https://github.com/Manopauzner/Protecao-de-dados/blob/main/Procedimento%20de%20comunicado%20a%20ANPD.png)
+(https://github.com/Manopauzner/Protecao-de-dados/blob/main/Procedimento%20de%20comunicado%20a%20ANPD.png)
 
 # ATIVIDADES 
 
