@@ -32,7 +32,7 @@ Conduzimos empresas e pessoas à fortificar seu negócio com segurança na infor
 
 # Últimas Atualizações
 
-[Procedimento de Comunicação ANPD e Titulares (Julho 2024)](https://github.com/Manopauzner/Protecao-de-dados/wiki/Home/_edit#)
+[Procedimento de Comunicação ANPD e Titulares (Julho 2024)](https://github.com/Manopauzner/Protecao-de-dados/wiki/Procedimento-de-Comunica%C3%A7%C3%A3o-ANPD-e-Titulares)
 Adicionamos um novo procedimento para responder de maneira ainda mais eficiente a incidentes de segurança, assegurando que as normas e decisões sejam conhecidas e cumpridas por nossos clientes, informamos alguns pontos críticos do regulamento de comunicação de Incidentes de Segurança publicada em abril de 2024, para empresas de tratamento de pequeno porte. 
 
 # Destaques de Segurança
