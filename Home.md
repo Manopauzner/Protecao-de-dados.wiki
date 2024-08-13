@@ -1,7 +1,5 @@
 ![](https://github.com/Manopauzner/Protecao-de-dados/blob/main/skyshi.png)
 
-SKYLAN e SKYSHIELD
-
 # Objetivo da Wiki
 Esta wiki foi criada para fornecer a todos os colaboradores, parceiros e stakeholders uma referência completa e atualizada sobre nossos padrões de segurança da informação e compliance. Aqui, você encontrará diretrizes detalhadas para garantir a conformidade com os regulamentos internos e externos, além de ferramentas para mitigar riscos e proteger nossos ativos digitais.
 Programa de Proteção de dados e privacidade.
