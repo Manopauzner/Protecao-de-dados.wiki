@@ -1,5 +1,7 @@
 SKYLAN e SKYSHIELD
-![](https://github.com/Manopauzner/Protecao-de-dados/blob/main/IMAGEM_LOGO_01_FUNDO_TRANPARENTE.png)
+
+
+
 
 ***
 
@@ -53,4 +55,6 @@ E-mail: sergio.estrela@skyshield.com.br
 
 # Contato e Suporte
 Se você tiver dúvidas, sugestões, ou precisar reportar um incidente de segurança, entre em contato com a nossa equipe de segurança da informação ou de compliance. Estamos comprometidos em manter nossos padrões de segurança e em responder rapidamente a qualquer ameaça ou questão de conformidade.
+
+![](https://github.com/Manopauzner/Protecao-de-dados/blob/main/IMAGEM_LOGO_01_FUNDO_TRANPARENTE.png)
 
